@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Fantastic Hotel</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+header {
+    background-color: #0b1d4d;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+header h1 span {
+    color: orange;
+}
+
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+
+.gallery-title {
+    text-align: center;
+    font-size: 50px;
+    color: #0b1d4d;
+    margin: 30px 0;
+}
+
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    padding: 0 20px 40px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+footer {
+  background-color: rgb(12, 16, 212);
+  color: #ccc;
+  text-align: center;
+  padding: 20px;
+  font-size: 20px;
+}
+
+
+@media(max-width: 768px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 500px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>FANTASTIC <span>HOTEL MANAGEMENT SYSTEM</span></h1>
+    <nav>
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+        <a href="home1.html">Home</a>
+        <a href="About Us.html">About</a>
+        <a href="Our Gallery.html">Gallery</a>
+        <a href="Rooms and Rates2.html">Room</a>
+        <a href="Contact Us.html">Contact Us</a>
+        <a href="Res.html">Reservation</a>
+    </nav>
+</header>
+
+<h2 class="gallery-title">Our Gallery</h2>
+
+<section class="gallery">
+    <img src="13.jpg">
+    <img src="14.png">
+    <img src="jg.png">
+    <img src="11.png">
+    <img src="15.png">
+    <img src="12.jpg">
+</section>
+<footer>
+  <p>&copy; 2026 FANTASTIC HOTEL. All Rights Reserved.</p>
+</footer>
+
+
+</body>
+</html>

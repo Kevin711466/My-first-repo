@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Fantastic Hotel Management System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #000;
+        }
+
+        
+        .navbar {
+            background-color: #05103a; 
+            padding: 15px 60px;
+            align-items: center;
+            color: white;
+            position: relative;
+            z-index: 10;
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            margin-left: 200px;
+        }
+
+        .logo span {
+            color: #f39c12; 
+            text-transform: uppercase;
+            font-size: 1.3rem;
+            margin-left: 200px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav-links li {
+            margin-left: 60px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #f39c12;
+        }
+
+        
+        .hero-section {
+            position: relative;
+            height: calc(100vh - 70px);
+            
+            background-image: url(KEVIN\ EBEN.jpg);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            padding: 0 8%;
+        }
+
+        .content-wrapper {
+            display: flex;
+            width: 100%;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+
+        
+        .title-side h1 {
+            color: white;
+            font-size: 4.5rem;
+            font-weight: 400;
+            margin-top: 20px;
+        }
+
+        
+        .details-side {
+            color: white;
+            max-width: 600px;
+        }
+
+        .details-side h2 {
+            font-size: 3.5rem;
+            margin-bottom: 30px;
+            font-weight: 400;
+        }
+
+        .info-row {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .label {
+            color: #f39c12; 
+            font-weight: bold;
+            margin-right: 15px;
+        }
+
+        .address-text {
+            color: #f39c12; 
+        }
+
+        
+        .social-box {
+            margin-top: 30px;
+        }
+
+        .fb-icon {
+            background-color: #1877f2;
+            color: white;
+            width: 70px;
+            height: 70px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            font-size: 2rem;
+            text-decoration: none;
+            transition: transform 0.3s;
+        }
+
+        .fb-icon:hover {
+            transform: scale(1.1);
+        }
+        footer {
+  background-color: black;
+  color: #ccc;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+        
+        @media (max-width: 992px) {
+            .content-wrapper {
+                flex-direction: column;
+                gap: 50px;
+            }
+            .title-side h1, .details-side h2 {
+                font-size: 3rem;
+            }
+            .info-row {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FANTASTIC <span>HOTEL MANAGEMENT SYSTEM</span></div>
+        <ul class="nav-links">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="home1.html">Home</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="About Us.html">About</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="Our Gallery.html">Gallery</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="Rooms and Rates2.html">Room</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <a href="Contact Us.html">Contact Us</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+             <a href="Res.html">Reservation</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            
+        </ul>
+    </nav>
+
+    <section class="hero-section">
+        <div class="content-wrapper">
+            
+            <div class="title-side">
+                <h1>Contact us</h1>
+            </div>
+
+            <div class="details-side">
+                <h2>Connect With Us</h2>
+                
+                <div class="info-row">
+                    <span class="label">Phone:</span> +250 733 684 292
+                </div>
+                
+                <div class="info-row">
+                    <span class="label">Email:</span> fantastichotel@gmail.com
+                </div>
+                
+                <div class="info-row address-text">
+                    <span class="label">Address</span> Nyanza, Kicukiro, Rwanda
+                </div>
+
+                <div class="social-box">
+                    <a href="https:Facebook.com" class="fb-icon">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+        
+    </section>
+    <footer>
+  <p>&copy; 2026 FANTASTIC HOTEL. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

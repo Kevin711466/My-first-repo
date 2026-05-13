@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Fantastic Hotel - About</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header{
+  background:#0b31a4;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
+
+header h1{
+  font-size:28px;
+  letter-spacing:1px;
+}
+
+header span{
+  color:orange;
+}
+
+/* NAVBAR */
+nav{
+  background:#072b98;
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  padding:10px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-size:18px;
+}
+
+nav a:hover{
+  color:orange;
+}
+
+/* ABOUT SECTION */
+.about{
+  background:#cfcfcf;
+  text-align:center;
+  padding:40px 20px;
+}
+
+.about h2{
+  font-size:50px;
+  margin-bottom:20px;
+}
+
+.about p{
+  font-size:22px;
+  max-width:900px;
+  margin:auto;
+  line-height:1.6;
+}
+
+/* SERVICES */
+.services{
+  margin-top:30px;
+}
+
+.services h3{
+  color:white;
+  font-size:30px;
+  margin-bottom:20px;
+}
+
+.service-container{
+  display:flex;
+  justify-content:space-around;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+.box{
+  width:40%;
+  min-width:300px;
+  text-align:left;
+}
+
+.box h4{
+  font-size:28px;
+  margin-bottom:10px;
+}
+
+.box p{
+  font-size:20px;
+  margin:10px 0;
+}
+
+.check{
+  color:orange;
+  font-size:22px;
+  margin-right:10px;
+}
+
+.image-section{
+  height:300px;
+  background:url("pool.jpg") no-repeat center/cover;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>FANTASTIC <span>HOTEL MANAGEMENT SYSTEM</span></h1>
+</header>
+
+<nav>
+  <a href="home1.html">Home</a>
+  <a href="About Us.html">About</a>
+  <a href="Our Gallery.html">Gallery</a>
+  <a href="Rooms and Rates2.html">Room</a>
+  <a href="Contact Us.html">Contact Us</a>
+  <a href="Res.html">Reservation</a>
+</nav>
+
+<section class="about">
+  <h2>About us</h2>
+
+  <p>
+    “My Hotel, Rooms, Delicious breakfast, foods and beverages pool,
+    for themselves and show my guest everything he needs to know.”
+  </p>
+
+  <div class="services">
+    <h3>Our services</h3>
+
+    <div class="service-container">
+
+      <div class="box">
+        <h4>24 Hours Restaurant</h4>
+        <p><span class="check">✔</span>24 hours room service</p>
+        <p><span class="check">✔</span>24-hour Concierge service</p>
+      </div>
+
+      <div class="box">
+        <h4>Stay First, Pay After!</h4>
+        <p><span class="check">✔</span>Decorated room</p>
+        <p><span class="check">✔</span>Proper air conditioned</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="image-section">
+    <img src="12.jpg"width="1300.000"height="500">
+</section>
+
+
+
+</body>
+</html>
