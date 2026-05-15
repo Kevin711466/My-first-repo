@@ -1,10 +1,11 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>All in One (HTML + CSS + JS)</title>
 
 <style>
-/* ===== RESET ===== */
 *{
   margin:0;
   padding:0;
@@ -12,7 +13,6 @@
   font-family: Arial, sans-serif;
 }
 
-/* ===== BACKGROUND ANIMATION ===== */
 body{
   height:100vh;
   display:flex;
@@ -20,7 +20,7 @@ body{
   align-items:center;
   background: linear-gradient(-45deg, red, green, black);
   background-size: 400% 400%;
-  animation: bgMove 6s infinite alternate;
+  animation: bgMove 6s ease-in-out infinite;
   color:white;
 }
 
@@ -29,7 +29,6 @@ body{
   100%{background-position:right;}
 }
 
-/* ===== BOX ===== */
 .container{
   text-align:center;
   padding:30px;
@@ -48,6 +47,7 @@ button{
   padding:10px 20px;
   border:none;
   cursor:pointer;
+  outline:none;
   background:green;
   color:white;
   border-radius:8px;
@@ -72,7 +72,10 @@ button:hover{
 
 <script>
 function changeText(){
-  document.getElementById("title").innerText = "JS irakora neza 🔥";
+  const title = document.getElementById("title");
+  if(title){
+    title.innerText = "JS irakora neza 🔥";
+  }
 }
 </script>
 
