@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Combined CSS Example</title>
+
+<style>
+/* ===== BASIC STYLE ===== */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:white;
+
+  /* ===== BACKGROUND ANIMATION ===== */
+  background: linear-gradient(-45deg, red, green, black);
+  background-size: 400% 400%;
+  animation: moveBg 6s infinite alternate;
+}
+
+@keyframes moveBg {
+  0% { background-position: left; }
+  100% { background-position: right; }
+}
+
+/* ===== BOX CONTENT ===== */
+.container{
+  text-align:center;
+  padding:30px;
+  background: rgba(0,0,0,0.6);
+  border-radius:15px;
+  box-shadow:0 0 20px rgba(255,255,255,0.2);
+}
+
+h1{
+  color:yellow;
+  margin-bottom:10px;
+}
+
+p{
+  color:white;
+}
+
+/* BUTTON */
+button{
+  margin-top:15px;
+  padding:10px 20px;
+  border:none;
+  cursor:pointer;
+  background:green;
+  color:white;
+  border-radius:8px;
+  transition:0.3s;
+}
+
+button:hover{
+  background:red;
+  transform:scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Welcome</h1>
+  <p>This is combined HTML + CSS + animation</p>
+  <button onclick="changeText()">Click Me</button>
+</div>
+
+<script>
+function changeText(){
+  document.querySelector("h1").innerText = "Hello Kevin Eben!";
+}
+</script>
+
+</body>
+</html>

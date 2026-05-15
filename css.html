@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rooms and Rates</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BACKGROUND ANIMATION */
+#particles-js{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(120deg, #0b1d51, #1a2a6c);
+    z-index: -1;
+    top: 0;
+    left: 0;
+}
+
+/* HEADER */
+header{
+    background:#0b1d51;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+header span{
+    color:orange;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-size:18px;
+}
+
+/* TITLE */
+h1{
+    text-align:center;
+    font-size:60px;
+    margin:20px 0;
+    color:black;
+}
+
+/* ROOMS */
+.container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#ffffff;
+    width:300px;
+    border-radius:10px;
+    overflow:hidden;
+    text-align:center;
+    position:relative;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* IMAGE */
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+/* TITLE ON IMAGE */
+.room-title{
+    position:absolute;
+    bottom:120px;
+    left:50%;
+    transform:translateX(-50%);
+    background:#0b1d51;
+    color:white;
+    padding:10px 20px;
+    font-size:20px;
+}
+
+/* STARS */
+.stars{
+    font-size:25px;
+    margin:10px 0;
+}
+
+/* PRICE */
+.price{
+    color:red;
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* BUTTON */
+button{
+    background:orange;
+    border:none;
+    padding:10px 20px;
+    font-size:18px;
+    margin:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ff9900;
+    transform:scale(1.1);
+}
+
+/* FOOTER */
+footer{
+    background:#0b1d51;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND -->
+<div id="particles-js"></div>
+
+<header>
+    <h2>FANTASTIC <span>HOTEL MANAGEMENT SYSTEM</span></h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Gallery</a>
+        <a href="#">Room</a>
+        <a href="#">Contact Us</a>
+    </nav>
+</header>
+
+<h1>Rooms And Rates</h1>
+
+<div class="container">
+
+    <div class="card">
+        <img src="16.png">
+        <div class="room-title">Deluxe Room</div>
+        <div class="stars">★★★★☆</div>
+        <span class="price">$300</span><br>
+        <button onclick="bookRoom('Deluxe Room - $300')">Book Now</button>
+    </div>
+
+    <div class="card">
+        <img src="14.png">
+        <div class="room-title">Deluxe Room</div>
+        <div class="stars">★★★★☆</div>
+        <span class="price">$550</span><br>
+        <button onclick="bookRoom('Deluxe Room - $550')">Book Now</button>
+    </div>
+
+    <div class="card">
+        <img src="10.webp">
+        <div class="room-title">Deluxe Room</div>
+        <div class="stars">★★★☆☆</div>
+        <span class="price">$200</span><br>
+        <button onclick="bookRoom('Deluxe Room - $200')">Book Now</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 FANTASTIC HOTEL. All Rights Reserved.</p>
+</footer>
+
+<!-- PARTICLES LIBRARY -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<script>
+// BOOK BUTTON
+function bookRoom(room){
+    alert("You selected: " + room + " ✅");
+}
+
+// BACKGROUND ANIMATION
+particlesJS("particles-js", {
+  "particles": {
+    "number": { "value": 100 },
+    "color": { "value": "#ffffff" },
+    "shape": { "type": "circle" },
+    "opacity": { "value": 0.5 },
+    "size": { "value": 3 },
+    "move": { "enable": true, "speed": 3 }
+  },
+  "interactivity": {
+    "events": {
+      "onhover": { "enable": true, "mode": "repulse" }
+    }
+  }
+});
+</script>
+
+</body>
+</html>

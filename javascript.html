@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reservation - Fantastic Hotel</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #eef2f3, #dfe9f3);
+}
+
+/* HEADER */
+header {
+    background-color: #05103a;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.brand span {
+    color: #f39c12;
+}
+
+/* FORM CONTAINER */
+.reservation-container {
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* BOX */
+.form-flex {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.info-box {
+    flex: 1;
+    min-width: 350px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.box-header {
+    background-color: #05103a;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.box-content {
+    padding: 20px;
+}
+
+/* FORM ROW */
+.form-row {
+    margin-bottom: 15px;
+}
+
+.form-row label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-row input,
+.form-row select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* RADIO */
+.radio-group {
+    display: flex;
+    gap: 10px;
+}
+
+/* FOOTER */
+.footer-row {
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* BUTTON */
+.submit-btn {
+    margin-top: 15px;
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    transform: scale(1.1);
+}
+
+/* ERROR */
+.error {
+    color: red;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2 class="brand">FANTASTIC <span>HOTEL MANAGEMENT SYSTEM</span></h2>
+</header>
+
+<main class="reservation-container">
+<h1>RESERVATION</h1>
+
+<form id="reservationForm">
+
+<div class="form-flex">
+
+<!-- PERSONAL -->
+<div class="info-box">
+<div class="box-header">PERSONAL INFORMATION</div>
+<div class="box-content">
+
+<div class="form-row">
+<label>First Name</label>
+<input type="text" id="fname">
+<div class="error" id="fnameError"></div>
+</div>
+
+<div class="form-row">
+<label>Email</label>
+<input type="email" id="email">
+<div class="error" id="emailError"></div>
+</div>
+
+<div class="form-row">
+<label>Phone</label>
+<input type="text" id="phone">
+<div class="error" id="phoneError"></div>
+</div>
+
+</div>
+</div>
+
+<!-- RESERVATION -->
+<div class="info-box">
+<div class="box-header">RESERVATION INFORMATION</div>
+<div class="box-content">
+
+<div class="form-row">
+<label>Room Type</label>
+<select id="room">
+<option value="">Select</option>
+<option>Single</option>
+<option>Double</option>
+</select>
+<div class="error" id="roomError"></div>
+</div>
+
+<div class="form-row">
+<label>Check-In</label>
+<input type="date" id="checkin">
+</div>
+
+<div class="form-row">
+<label>Check-Out</label>
+<input type="date" id="checkout">
+</div>
+
+</div>
+</div>
+
+</div>
+
+<div class="footer-row">
+<label>Payment</label>
+<select id="payment">
+<option value="">Select</option>
+<option>Cash</option>
+<option>Card</option>
+</select>
+<div class="error" id="payError"></div>
+
+<br>
+<button type="submit" class="submit-btn">SUBMIT</button>
+</div>
+
+</form>
+</main>
+
+<script>
+// FORM VALIDATION
+document.getElementById("reservationForm").addEventListener("submit", function(e){
+
+    let valid = true;
+
+    // First Name
+    let fname = document.getElementById("fname").value;
+    if(fname === ""){
+        document.getElementById("fnameError").innerText = "Enter your name";
+        valid = false;
+    } else {
+        document.getElementById("fnameError").innerText = "";
+    }
+
+    // Email
+    let email = document.getElementById("email").value;
+    if(email === ""){
+        document.getElementById("emailError").innerText = "Enter email";
+        valid = false;
+    } else {
+        document.getElementById("emailError").innerText = "";
+    }
+
+    // Phone
+    let phone = document.getElementById("phone").value;
+    if(phone === ""){
+        document.getElementById("phoneError").innerText = "Enter phone";
+        valid = false;
+    } else {
+        document.getElementById("phoneError").innerText = "";
+    }
+
+    // Room
+    let room = document.getElementById("room").value;
+    if(room === ""){
+        document.getElementById("roomError").innerText = "Select room";
+        valid = false;
+    } else {
+        document.getElementById("roomError").innerText = "";
+    }
+
+    // Payment
+    let payment = document.getElementById("payment").value;
+    if(payment === ""){
+        document.getElementById("payError").innerText = "Select payment";
+        valid = false;
+    } else {
+        document.getElementById("payError").innerText = "";
+    }
+
+    if(!valid){
+        e.preventDefault();
+    } else {
+        alert("Reservation Successful ✅");
+    }
+
+});
+</script>
+
+</body>
+</html>
